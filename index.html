@@ -91,6 +91,15 @@
   .link .label { text-align: center; line-height: 1.2; }
   @media (prefers-reduced-motion: reduce) { .link { transition: none; } }
 </style>
+<!-- Clarity: etiqueta da pagina (filtrar por "pagina" e "origem" no painel) -->
+<script>
+window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};
+(function(){var p=location.pathname.split("/").filter(Boolean)[0]||"raiz";clarity("set","pagina",p);var s=new URLSearchParams(location.search).get("utm_source");if(s)clarity("set","origem",s);})();
+</script>
+<!-- Microsoft Clarity -->
+<script>
+window.addEventListener('load',function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","w3fnz1hr1l");});
+</script>
 </head>
 <body>
   <main>
